@@ -1,9 +1,11 @@
 <script setup>
-
+import ThemeProvider from "./components/ThemeProvider.vue";
 </script>
 
 <template>
- <router-view />
+  <ThemeProvider>
+    <router-view />
+  </ThemeProvider>
 </template>
 
 <style scoped>

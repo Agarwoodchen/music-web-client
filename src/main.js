@@ -1,7 +1,7 @@
 import { createApp } from 'vue'
 import './style.css'
 import App from './App.vue'
-// import './assets/global.css'  // 引入全局样式
+import './assets/global.css'  // 引入全局样式
 import router from './router/index'  // 引入路由
 // import ElementPlus from 'element-plus'
 // import 'element-plus/dist/index.css'
