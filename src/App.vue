@@ -1,10 +1,13 @@
 <script setup>
-import ThemeProvider from "./components/ThemeProvider.vue";
+import ThemeProvider from "./components/ThemeProvider.vue"
+import ThemeToggle from "./components/ThemeToggle.vue"
 </script>
 
 <template>
   <ThemeProvider>
     <router-view />
+    <!-- 悬浮在右下角 -->
+    <ThemeToggle class="floating-toggle" />
   </ThemeProvider>
 </template>
 
@@ -20,5 +23,13 @@ import ThemeProvider from "./components/ThemeProvider.vue";
 }
 .logo.vue:hover {
   filter: drop-shadow(0 0 2em #42b883aa);
+}
+
+/* 悬浮按钮样式 */
+.floating-toggle {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 999; /* 确保在最上层 */
 }
 </style>
