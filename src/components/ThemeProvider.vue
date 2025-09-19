@@ -4,11 +4,11 @@
   </div>
 </template>
 
-<script setup lang="ts">
+<script setup>
 import { ref, provide, computed, watchEffect } from 'vue'
-import { ThemeSymbol, Theme } from '../theme-context'
+import { ThemeSymbol } from '../theme-context.js'
 
-const theme = ref<Theme>('light')
+const theme = ref('light')
 
 // 切换主题函数
 const toggleTheme = () => {
@@ -16,13 +16,13 @@ const toggleTheme = () => {
 }
 
 // 设置指定主题
-const setTheme = (t: Theme) => {
+const setTheme = (t) => {
   theme.value = t
 }
 
 // 自动根据本地存储或系统偏好设置主题
 if (localStorage.getItem('theme')) {
-  theme.value = localStorage.getItem('theme') as Theme
+  theme.value = localStorage.getItem('theme')
 } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
   theme.value = 'dark'
 }
