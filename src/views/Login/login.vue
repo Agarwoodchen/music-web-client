@@ -70,10 +70,10 @@ import { ref } from 'vue'
 import { useRouter } from 'vue-router'
 import { inject } from 'vue'
 // import { ThemeSymbol } from '../../theme-context'
-// import { loginApi } from '../../api/authService'
-// import { ElMessage } from 'element-plus'
-// import config from '../../api/config.js';
-// const router = useRouter()
+import { loginApi } from '../../api/authService'
+import { ElMessage } from 'element-plus'
+import config from '../../api/config.js';
+const router = useRouter()
 
 // const themeContext = inject(ThemeSymbol)
 // if (!themeContext) {
@@ -92,69 +92,67 @@ const loginErrors = ref({
   password: ''
 })
 
-// const showLoginPassword = ref(false)
-// const loginLoading = ref(false)
+const showLoginPassword = ref(false)
+const loginLoading = ref(false)
 
-// const validateLoginForm = () => {
-//   let isValid = true
-//   loginErrors.value = { email: '', password: '' }
+const validateLoginForm = () => {
+  let isValid = true
+  loginErrors.value = { email: '', password: '' }
 
-//   if (!loginForm.value.email) {
-//     loginErrors.value.email = '请输入邮箱地址'
-//     isValid = false
-//   } else if (!/^\S+@\S+\.\S+$/.test(loginForm.value.email)) {
-//     loginErrors.value.email = '请输入有效的邮箱地址'
-//     isValid = false
-//   }
+  if (!loginForm.value.email) {
+    loginErrors.value.email = '请输入邮箱地址'
+    isValid = false
+  } else if (!/^\S+@\S+\.\S+$/.test(loginForm.value.email)) {
+    loginErrors.value.email = '请输入有效的邮箱地址'
+    isValid = false
+  }
 
-//   if (!loginForm.value.password) {
-//     loginErrors.value.password = '请输入密码'
-//     isValid = false
-//   } else if (loginForm.value.password.length < 6) {
-//     loginErrors.value.password = '密码长度不能少于6个字符'
-//     isValid = false
-//   }
+  if (!loginForm.value.password) {
+    loginErrors.value.password = '请输入密码'
+    isValid = false
+  } else if (loginForm.value.password.length < 6) {
+    loginErrors.value.password = '密码长度不能少于6个字符'
+    isValid = false
+  }
 
-//   return isValid
-// }
+  return isValid
+}
 
-// const handleLogin = async () => {
-//   if (!validateLoginForm()) return;
+const handleLogin = async () => {
+  if (!validateLoginForm()) return;
 
-//   loginLoading.value = true;
+  loginLoading.value = true;
 
-//   const email = loginForm.value.email;
-//   const password = loginForm.value.password;
-  
-  
+  const email = loginForm.value.email;
+  const password = loginForm.value.password;
 
-//   try {
-//     const result = await loginApi(email, password);
+  try {
+    const result = await loginApi(email, password);
 
-//     // 人为延迟 1 秒用于加载体验
-//     await new Promise(resolve => setTimeout(resolve, 1000));
+    // 人为延迟 1 秒用于加载体验
+    await new Promise(resolve => setTimeout(resolve, 1000));
 
-//     if (result.success) {
-//       // 保存 token 和用户信息到 localStorage
-//       localStorage.setItem('token', result.token);
-//       localStorage.setItem('user', JSON.stringify(result.user));
+    if (result.success) {
+      // 保存 token 和用户信息到 localStorage
+      localStorage.setItem('token', result.token);
+    //   localStorage.setItem('user', JSON.stringify(result.user));
 
-//       // 保存 API_BASE_URL 到 localStorage（如果你有需要在别处读取）
-//       localStorage.setItem('API_BASE_URL', config.API_BASE_URL);
+    //   // 保存 API_BASE_URL 到 localStorage（如果你有需要在别处读取）
+    //   localStorage.setItem('API_BASE_URL', config.API_BASE_URL);
 
-//       ElMessage.success(result.message || '登录成功');
-//       router.push('/');
-//     } else {
-//       ElMessage.error(result.message || '登录失败');
-//     }
+      ElMessage.success(result.message || '登录成功');
+      router.push('/');
+    } else {
+      ElMessage.error(result.message || '登录失败');
+    }
 
-//   } catch (err) {
-//     ElMessage.error('登录出错，请稍后再试');
-//     console.error(err);
-//   } finally {
-//     loginLoading.value = false;
-//   }
-// }
+  } catch (err) {
+    ElMessage.error('登录出错，请稍后再试');
+    console.error(err);
+  } finally {
+    loginLoading.value = false;
+  }
+}
 </script>
 
 <style scoped>
