@@ -1,70 +1,70 @@
 :root {
   /* 亮色模式配色 */
-  --bg-color: #f4f7fb; /* 更柔和的米白色背景 */
-  --text-color: #2b3a42; /* 深灰色文本，更清晰易读 */
-  --button-bg: #3b82f6; /* 更鲜明的蓝色按钮 */
+  --bg-color: #fefcfb;        /* 极淡米色背景，更温暖柔和 */
+  --text-color: #1e2a32;      /* 深蓝灰色文本，易读且柔和 */
+  --button-bg: #10b981;       /* 清新的薄荷绿按钮 */
   --button-text-color: #ffffff;
-  --card-bg: #ffffff; /* 纯白卡片 */
-  --link-color: #0061f2; /* 深蓝色链接，增强对比度 */
+  --card-bg: #ffffff;          /* 纯白卡片 */
+  --link-color: #3b82f6;       /* 鲜明蓝色链接 */
 
   /* 辅助变量 */
-  --border-color: #d1d8e0; /* 更浅的灰色边框 */
+  --border-color: #e2e8f0;    /* 浅灰色边框，更柔和 */
   --input-bg: #ffffff;
-  --input-text: #2b3a42;
-  --input-border: #dbe2e7; /* 轻微灰色边框 */
-  --hover-bg: #f1f5fb; /* 浅蓝色悬停背景 */
-  --shadow-color: rgba(0, 0, 0, 0.1); /* 更柔和的阴影 */
+  --input-text: #1e2a32;
+  --input-border: #cfd8e3;    /* 柔和灰色边框 */
+  --hover-bg: #f0fdfa;        /* 浅绿色悬停背景 */
+  --shadow-color: rgba(30, 42, 50, 0.08); /* 柔和阴影 */
   --header-bg: #ffffff;
-  --footer-bg: #f7fafc; /* 极浅灰色页脚 */
+  --footer-bg: #f9fafb;        /* 极浅灰页脚 */
 
   /* 状态色 */
-  --success-color: #34d399; /* 清新的绿色 */
-  --warning-color: #f59e0b; /* 保持琥珀色 */
-  --error-color: #ef4444; /* 强烈的红色 */
+  --success-color: #34d399;   /* 清新的绿色 */
+  --warning-color: #fbbf24;   /* 明亮琥珀色 */
+  --error-color: #f87171;     /* 柔和红色 */
 
   /* 滚动条 */
-  --scrollbar-bg: #f4f7fb;
-  --scrollbar-thumb: #d1d8e0;
+  --scrollbar-bg: #fefcfb;
+  --scrollbar-thumb: #e2e8f0;
 
-   /* 收藏按钮 */
   /* 收藏按钮 */
-  --favorite-bg: #7969b9;         /* 优雅紫色 */
+  --favorite-bg: #f472b6;        /* 活力粉色 */
   --favorite-text-color: #ffffff; /* 白色文字 */
 }
 
+
 html.dark {
   /* 暗色模式配色 */
-  --bg-color: #2d3748; /* 深灰蓝色背景 */
-  --text-color: #edf2f7; /* 轻灰蓝色文本，增强对比 */
-  --button-bg: #6366f1; /* 更亮的靛蓝色按钮 */
+  --bg-color: #121826; /* 深邃夜空蓝黑背景 */
+  --text-color: #e5e7eb; /* 柔和浅灰白文字 */
+  --button-bg: #3b82f6; /* 明亮的蓝色按钮 */
   --button-text-color: #ffffff;
-  --card-bg: #374151; /* 更深的灰蓝色卡片 */
-  --link-color: #60a5fa; /* 更亮的蓝色链接 */
+  --card-bg: #1f2937; /* 深灰卡片背景 */
+  --link-color: #38bdf8; /* 青蓝色链接，更显清爽 */
 
   /* 辅助变量 */
-  --border-color: #4a5568; /* 中等灰蓝色边框 */
-  --input-bg: #374151;
-  --input-text: #edf2f7;
-  --input-border: #4a5568;
-  --hover-bg: #2d3748; /* 卡片颜色作为悬停背景 */
-  --shadow-color: rgba(0, 0, 0, 0.3);
-  --header-bg: #2d3748;
-  --footer-bg: #2d3748;
+  --border-color: #334155; /* 深蓝灰边框 */
+  --input-bg: #1e293b; /* 输入框背景 */
+  --input-text: #f1f5f9; /* 输入框文字颜色 */
+  --input-border: #475569; /* 输入框边框 */
+  --hover-bg: #1e293b; /* 悬停时略亮的背景 */
+  --shadow-color: rgba(0, 0, 0, 0.5);
+  --header-bg: #0f172a; /* 顶部更深色背景 */
+  --footer-bg: #0f172a; /* 底部更深色背景 */
 
-  /* 状态色保持相同或微调 */
-  --success-color: #34d399;
-  --warning-color: #f59e0b;
-  --error-color: #ef4444;
+  /* 状态色（更现代） */
+  --success-color: #10b981; /* 祖母绿 */
+  --warning-color: #facc15; /* 明亮黄 */
+  --error-color: #ef4444; /* 鲜艳红 */
 
   /* 滚动条 */
-  --scrollbar-bg: #374151;
-  --scrollbar-thumb: #4a5568;
+  --scrollbar-bg: #1e293b;
+  --scrollbar-thumb: #475569;
 
-
-     /* 收藏按钮 */
-   --favorite-bg: #7969b9;         /* 深一点的琥珀色用于暗色背景 */
+  /* 收藏按钮 */
+  --favorite-bg: #a855f7; /* 明亮紫色，突出操作 */
   --favorite-text-color: #fff;
 }
+
 
 
 body {
