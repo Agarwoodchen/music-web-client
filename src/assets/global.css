@@ -1,34 +1,34 @@
 :root {
-  /* 亮色模式配色 */
-  --bg-color: #fefcfb;        /* 极淡米色背景，更温暖柔和 */
-  --text-color: #1e2a32;      /* 深蓝灰色文本，易读且柔和 */
-  --button-bg: #10b981;       /* 清新的薄荷绿按钮 */
+   /* 亮色模式配色 */
+  --bg-color: #c8d4e2; /* 明亮柔和的灰白背景 */
+  --text-color: #1f2937; /* 深灰文字，保证可读性 */
+  --button-bg: #2563eb; /* 鲜明蓝色按钮 */
   --button-text-color: #ffffff;
-  --card-bg: #ffffff;          /* 纯白卡片 */
-  --link-color: #3b82f6;       /* 鲜明蓝色链接 */
+  --card-bg: #ffffff; /* 纯白卡片背景 */
+  --link-color: #0284c7; /* 清爽蓝色链接 */
 
   /* 辅助变量 */
-  --border-color: #e2e8f0;    /* 浅灰色边框，更柔和 */
-  --input-bg: #ffffff;
-  --input-text: #1e2a32;
-  --input-border: #cfd8e3;    /* 柔和灰色边框 */
-  --hover-bg: #f0fdfa;        /* 浅绿色悬停背景 */
-  --shadow-color: rgba(30, 42, 50, 0.08); /* 柔和阴影 */
-  --header-bg: #ffffff;
-  --footer-bg: #f9fafb;        /* 极浅灰页脚 */
+  --border-color: #e5e7eb; /* 浅灰边框 */
+  --input-bg: #ffffff; /* 输入框背景 */
+  --input-text: #111827; /* 输入框文字颜色 */
+  --input-border: #cbd5e1; /* 输入框边框 */
+  --hover-bg: #f3f4f6; /* 悬停时淡灰背景 */
+  --shadow-color: rgba(0, 0, 0, 0.1);
+  --header-bg: #f1f5f9; /* 顶部浅灰背景 */
+  --footer-bg: #f1f5f9; /* 底部浅灰背景 */
 
-  /* 状态色 */
-  --success-color: #34d399;   /* 清新的绿色 */
-  --warning-color: #fbbf24;   /* 明亮琥珀色 */
-  --error-color: #f87171;     /* 柔和红色 */
+  /* 状态色（和暗色系呼应） */
+  --success-color: #059669; /* 祖母绿（稍深） */
+  --warning-color: #eab308; /* 温暖亮黄 */
+  --error-color: #dc2626; /* 鲜明红 */
 
   /* 滚动条 */
-  --scrollbar-bg: #fefcfb;
-  --scrollbar-thumb: #e2e8f0;
+  --scrollbar-bg: #f3f4f6;
+  --scrollbar-thumb: #d1d5db;
 
   /* 收藏按钮 */
-  --favorite-bg: #f472b6;        /* 活力粉色 */
-  --favorite-text-color: #ffffff; /* 白色文字 */
+  --favorite-bg: #9333ea; /* 活泼紫色 */
+  --favorite-text-color: #fff;
 }
 
 

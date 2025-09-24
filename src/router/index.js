@@ -2,6 +2,7 @@ import { createRouter, createWebHistory } from 'vue-router'
 import Home from '../views/Home/home.vue'
 import About from '../views/About/about.vue'
 import Login from '../views/Login/login.vue'
+import Welcome from '../views/welcome/welcome.vue'
 
 const routes = [
   {
@@ -21,6 +22,11 @@ const routes = [
     name: 'Login',
     component: Login,
   },
+  {
+    path: '/welcome',
+    name: 'Welcome',
+    component: Welcome,
+  },
 ]
 
 const router = createRouter({
@@ -33,10 +39,10 @@ router.beforeEach((to, from, next) => {
   const token = localStorage.getItem('token')
 
   if (to.meta.requiresAuth && !token) {
-    // 没有登录，跳转到登录页
-    next({ path: '/login' })
+    // 没有登录 → 跳到 welcome
+    next({ path: '/welcome' })
   } else if (to.path === '/login' && token) {
-    // 已经登录，还去 login，直接跳首页
+    // 已经登录，还去 login → 跳首页
     next({ path: '/' })
   } else {
     next()
