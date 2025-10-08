@@ -9,7 +9,7 @@ const apiClient = axios.create({
 // 用户登录 API
 export const loginApi = async (email, password) => {
   try {
-    const response = await apiClient.post('/login', { email, password });
+    const response = await apiClient.post('/user/client/login', { email, password });
 
     // 后端返回 { message: "登录成功", token }
     return {
